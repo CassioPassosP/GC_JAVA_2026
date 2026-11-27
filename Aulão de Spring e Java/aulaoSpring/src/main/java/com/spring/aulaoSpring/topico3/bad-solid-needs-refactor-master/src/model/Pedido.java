@@ -52,4 +52,14 @@ public class Pedido {
     public void setValorFinal(double valorFinal) {
         this.valorFinal = valorFinal;
     }
+
+    @Override
+    public String toString() {
+        return "Pedido{" +
+                "tipoCliente=" + tipoCliente +
+                ", emailCliente='" + emailCliente + '\'' +
+                ", itens=" + itens +
+                ", valorFinal=" + valorFinal +
+                '}';
+    }
 }

@@ -12,11 +12,9 @@ public class PedidoRepository {
         return pedidos;
     }
 
-    public static void setPedidos(List<Pedido> pedidos) {
-        PedidoRepository.pedidos = pedidos;
+    public static void salvar(Pedido pedido) {
+        System.out.println("Salvando pedido no MySQL...");
+        pedidos.add(pedido);
     }
 
-    public void salvar() {
-        System.out.println("Salvando pedido no MySQL...");
-    }
 }
