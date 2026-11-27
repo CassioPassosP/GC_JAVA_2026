@@ -1,4 +1,4 @@
-package com.spring.aulaoSpring.questao1ListaEx;
+package com.spring.aulaoSpring.topico2;
 
 public class Utilitarios {
     public void duplica(Repositorio A, Repositorio B){

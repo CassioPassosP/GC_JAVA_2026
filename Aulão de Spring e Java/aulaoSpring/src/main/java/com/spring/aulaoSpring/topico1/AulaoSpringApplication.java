@@ -1,4 +1,4 @@
-package com.spring.aulaoSpring.sayajin1;
+package com.spring.aulaoSpring.topico1;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
