@@ -1,9 +1,8 @@
-package com.spring.aulaoSpring;
+package com.spring.aulaoSpring.sayajin1;
 
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 @SpringBootApplication
