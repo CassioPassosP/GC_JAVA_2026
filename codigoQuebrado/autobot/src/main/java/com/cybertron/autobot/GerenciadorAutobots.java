@@ -14,8 +14,9 @@ public class GerenciadorAutobots {
 
     private List<Autobot> lista = new ArrayList<>();
 
-    public void adicionar(Autobot a) {
-        lista.add(a);
+    //erro 2 - variavel autobot abreviada para a
+    public void adicionar(Autobot autobot) {
+        lista.add(autobot);
     }
 
     //erro 3 - tenta somar um objeto da lista que não existe porque a arraylist tem um tamanho de 3 mas o índice começa do zero
