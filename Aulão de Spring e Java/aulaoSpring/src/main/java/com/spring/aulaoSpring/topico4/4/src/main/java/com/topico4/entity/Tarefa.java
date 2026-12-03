@@ -42,7 +42,7 @@ public class Tarefa {
         this.descricao = descricao;
     }
 
-    public boolean isConcluida() {
+    public boolean getConcluida() {
         return concluida;
     }
 
