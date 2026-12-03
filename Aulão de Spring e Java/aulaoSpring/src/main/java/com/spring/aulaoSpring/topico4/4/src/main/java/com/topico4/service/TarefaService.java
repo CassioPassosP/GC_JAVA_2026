@@ -30,14 +30,11 @@ public class TarefaService {
     }
 
     @Transactional
-    public Tarefa atualizar(Long id,Tarefa tarefaAtualizada) {
+    public Tarefa atualizar(Long id,Boolean concluida) {
         Tarefa tarefaExistente = tarefaRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Usuário não encontrado com id: " + id));
 
-        tarefaExistente.setTitulo(tarefaAtualizada.getTitulo());
-        tarefaExistente.setDescricao(tarefaAtualizada.getDescricao());
-        tarefaExistente.setConcluida(tarefaAtualizada.getConcluida());
-        tarefaExistente.setPrioridade(tarefaAtualizada.getPrioridade());
+        tarefaExistente.setConcluida(concluida);
 
         return tarefaRepository.save(tarefaExistente);
     }
